@@ -1,4 +1,4 @@
-
+# bmplib
 ## Goals for bmplib 1.x:
 - Successfully read any half-way sane BMP
 - Write any sensible BMP
