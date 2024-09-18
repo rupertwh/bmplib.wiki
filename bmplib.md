@@ -1,22 +1,18 @@
 
-# bmplib 1.1
-
----
-
 ## Goals for bmplib 1.x:
 - Successfully read any half-way sane BMP
 - Write any sensible BMP
 - Robustness! Don't let malformed BMPs crash us
 
 ## Current status (v1.1.0):
-- Reading BMP files:
+### Reading BMP files:
   successful results from trying to read sample images from Jason Summers'
   fantastic BMP Suite at https://entropymine.com/jason/bmpsuite/ :
     - all 'good' files
     - most 'questionable' files (see below)
     - some 'bad' files
 
-  Questionable files that failed:
+####  Questionable files that failed:
   - embedded JPEG and PNG. Not really a fail. We return BMP_RESULT_JPEG or
     BMP_RESULT_PNG and leave the file pointer in the correct state
     to be passed on to either libpng or libjpeg. Works as designed. Don't
@@ -28,7 +24,7 @@
     values. See TODO.
 
 
-- Writing BMP files:
+### Writing BMP files:
   - RGB 8/24/32 only, no indexed files.
   - any bit-depth combination for the RGBA channels.
   - write RI_RGB when possible, RI_(ALPHA)BITFIELDS only when
