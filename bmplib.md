@@ -6,21 +6,21 @@
 
 ## Current status (v1.1.0):
 ### Reading BMP files:
-  successful results from trying to read sample images from Jason Summers'
-  fantastic BMP Suite at https://entropymine.com/jason/bmpsuite/ :
-    - all 'good' files
-    - most 'questionable' files (see below)
-    - some 'bad' files
+successful results from trying to read sample images from Jason Summers'
+fantastic BMP Suite at https://entropymine.com/jason/bmpsuite/ :
+- all 'good' files
+- most 'questionable' files (see below)
+- some 'bad' files
 
 ####  Questionable files that failed:
-  - embedded JPEG and PNG. Not really a fail. We return BMP_RESULT_JPEG or
+- embedded JPEG and PNG. Not really a fail. We return BMP_RESULT_JPEG or
     BMP_RESULT_PNG and leave the file pointer in the correct state
     to be passed on to either libpng or libjpeg. Works as designed. Don't
     want to create dependency on those libs.
-  - RLE24 and Huffman-encoded OS/2 BMPs: see TODO.
-  - 64bit: No plans to implement until officially established. Seems silly
+- RLE24 and Huffman-encoded OS/2 BMPs: see TODO.
+- 64bit: No plans to implement until officially established. Seems silly
     anyway, just use 16-bit PNG!
-  - Not really a fail, we simply ignore icc-profiles and chromaticity/gamma
+- Not really a fail, we simply ignore icc-profiles and chromaticity/gamma
     values. See TODO.
 
 
@@ -66,6 +66,7 @@
 
 ## Misc:
 - [x] License: probably LPGL3? That's what I'm going with for now.
+
 
 
 Cheers,
