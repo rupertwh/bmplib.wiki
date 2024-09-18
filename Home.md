@@ -7,7 +7,7 @@
 ## Current status (v1.1.0):
 ### Reading BMP files:
 successful results from trying to read sample images from Jason Summers'
-fantastic BMP Suite at https://entropymine.com/jason/bmpsuite/ :
+fantastic [BMP Suite](https://entropymine.com/jason/bmpsuite/):
 - all 'good' files
 - most 'questionable' files (see below)
 - some 'bad' files
